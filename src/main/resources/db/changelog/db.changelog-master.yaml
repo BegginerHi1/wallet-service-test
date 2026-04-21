@@ -1,0 +1,7 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/001-create-schema.sql
+  - include:
+      file: db/changelog/002-create-wallets.sql
+  - include:
+      file: db/changelog/003-create-transactions.sql
